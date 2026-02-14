@@ -115,7 +115,7 @@ class AdminClient(_AdminClientImpl):
     Requires broker version v0.11.0.0 or later.
     """
 
-    def __init__(self, conf: Dict[str, Union[str, int, float, bool]], **kwargs: Any) -> None:
+    def __init__(self, conf: Dict[str, Union[str, int, float, bool, None]], **kwargs: Any) -> None:
         """
         Create a new AdminClient using the provided configuration dictionary.
 
